@@ -1,0 +1,11 @@
+stages:
+  train_v0:
+    cmd: python src/train.py --data data/iris_csv_v0.csv --out 
+      models/model_v0.pkl
+    deps:
+    - data/iris_csv_v0.csv
+    - params.yaml
+    - src/preprocess.py
+    - src/train.py
+    outs:
+    - models/model_v0.pkl
