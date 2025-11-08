@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/agrima/OneDrive/Desktop/New%20folder%20%282%29/22f2000781_IITMBS_MLOPS_OPPE1_MOCK/mlruns/466962230843057783/62fd1ab0580a421f9d868a602f89543e/artifacts
+end_time: 1762632407413
+entry_point_name: ''
+experiment_id: '466962230843057783'
+lifecycle_stage: active
+run_id: 62fd1ab0580a421f9d868a602f89543e
+run_name: calm-pug-511
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762632407190
+status: 3
+tags: []
+user_id: Agrima

@@ -25,3 +25,28 @@ stages:
       hash: md5
       md5: f14bb66a4bc0373174b52bd128b2a1de
       size: 1359
+  train_v1:
+    cmd: python src/train.py --data data/iris_csv_v1.csv --out 
+      models/model_v1.pkl
+    deps:
+    - path: data/iris_csv_v1.csv
+      hash: md5
+      md5: 95d8300fe0c84c4814f4dd187f7b1627
+      size: 1310
+    - path: params.yaml
+      hash: md5
+      md5: c53bb9fc3797eaa8541813084bb46194
+      size: 97
+    - path: src/preprocess.py
+      hash: md5
+      md5: b34e715f15290d45cb93884b35435943
+      size: 908
+    - path: src/train.py
+      hash: md5
+      md5: 0061f54d78ccff3fa83f4d64455ab4c1
+      size: 2423
+    outs:
+    - path: models/model_v1.pkl
+      hash: md5
+      md5: 859422c9b0823f88c28dd347b582b2d6
+      size: 1359
